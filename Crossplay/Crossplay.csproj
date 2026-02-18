@@ -4,6 +4,7 @@
     <TargetFramework>net9.0</TargetFramework>
     <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
     <Version>2.5</Version>
+    <Authors>Moneylover3246</Authors>
   </PropertyGroup>
 
   <ItemGroup>

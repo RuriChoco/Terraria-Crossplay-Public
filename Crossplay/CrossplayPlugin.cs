@@ -129,7 +129,7 @@ namespace Crossplay
             StringBuilder sb = new StringBuilder()
                 .Append("Crossplay has been enabled & has whitelisted the following versions:\n")
                 .Append(string.Join(", ", _supportedVersions.Values))
-                .Append("\n\nIf there are any issues please report them here: https://github.com/RuriChoco/Terraria-Crossplay/issues");
+                .Append("\n\nIf there are any issues please report them here: https://github.com/RuriChoco/Terraria-Crossplay-Public/issues");
 
             Console.ForegroundColor = ConsoleColor.Magenta;
             Console.WriteLine("-------------------------------------");
